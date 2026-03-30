@@ -1,0 +1,311 @@
+
+/* <--- Algemene Code ---> */
+@import url('https://fonts.googleapis.com');
+
+
+*{
+    box-sizing: border-box; /* voorkomt problemen met padding en div*/
+    margin: 0; /* haalt standaard marges weg*/
+    padding: 0;
+}
+
+body {
+  background-color: #35404C; 
+  font-family: Arial;
+  overflow-x: hidden;
+  margin: 0; /*geen ruimte aan de buitenkant van de body*/
+  padding: 0;
+}
+
+.wrapper {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.wrapper h1 {
+    text-align: center;
+    color: #83FFAC;
+    margin-top: 40px;
+    margin-bottom: 10px;
+}
+
+.wrapper p {
+    text-align: center;
+    color: #61988E;
+    margin-bottom: 40px;
+    font-size: 18px;
+}
+
+/* <--- navigatie (balk) ---> */
+
+nav {
+    background-color: #07090F; /* De zwarte achtergrond over de hele breedte */
+    width: 100%;
+    padding: 20px 0;
+
+    /*<-- vastzetten navigatiebalk als je scrolt -->*/
+    position: sticky;
+    top: 0;
+    z-index: 1000; /* zorgt ervoor dat de balk altijd boven de rest zit*/
+}
+
+.nav-container { /* De container die logo en knoppen naast elkaar zet */
+    max-width: 1140px;
+    width: 95%;
+    margin: 0 auto;
+    display: flex; /* Zorgt dat logo en knoppen naast elkaar staan */
+    align-items: center; /* Alles verticaal in het midden */
+}
+
+.nav-links {
+    display: flex; /* dit zet de knoppen naast elkaar in plaats van onder elkaar */
+    list-style: none; /* Haalt de zwarte bolletjes weg */
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    margin-left: 30px; /* Ruimte tussen de knoppen */
+}
+
+.nav-links a {
+    color: #83FFAC;
+    text-decoration: none;
+    font-family: sans-serif;
+}
+
+.nav-links a:hover {
+    color: #ccc; /* Kleurt als je eroverheen hovert */
+}
+
+/* Titels en koppen container*/
+.container_box {
+    display: flex;
+    margin-left: 0px;
+    margin-top: 50px;
+    color: #61988E;
+    font-size: 50px;
+    font-weight: bold;
+    justify-content: center; /* Horizontaal in het midden */
+    align-items: center; /*  */
+    width: 100%; /* volle breedte container*/
+}
+
+/* Banner */
+
+.banner {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.banner img {
+    max-width: 750px;
+    width: 100%;
+    height: auto;
+}
+
+/* Knoppen*/
+
+.button-container {
+    display: flex;
+    justify-content: center; /* Dit zet de button in het midden */
+    width: 100%;
+}
+
+.button {
+  background-color: #61988E; /* kleur van de knop */
+  border-radius: 10px; /* zorgt voor de ronding van de hoeken*/
+  padding: 15px 64px; /* grootte van het blok */
+  text-align: center; /* tekst in het midden */
+  text-decoration: none; /* tekst heeft geen underline */
+  display: inline-block; /* knop is een blok */
+  font-size: 16px; /* de grootte van het font*/
+  font-weight: bold; /* dikgedrukte tekst */
+}
+
+/* Producten*/
+
+.container_products {
+    display: flex;
+    align-items: center;
+    margin-left: 0px; /* afstand vanaf de linkerkant */
+    margin-top: 40px; /* afstand vanaf de container er boven*/
+    gap: 50px; /* afstand tussen de producten */
+    color: #61988E;
+    font-size: 40px;
+    font-weight: bold;
+    justify-content: center; /* Horizontaal in het midden */
+    width: 100%; /* volle breedte container*/
+}
+
+.product-card {
+    text-align: center;
+}
+
+.product-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover; /*foto bijsnijden*/
+    border-radius: 8px;
+}
+
+.product-card p {
+    margin-top: 10px;
+    margin-left: 0;
+}
+
+.main-product {
+    margin-top: 50px;
+    margin-left: 75px;
+    display: flex;
+    gap: 40px;
+}
+
+.main-product img {
+    width: 415px;
+    height: auto;
+    border-radius: 10px;
+    background-color: #a0b2a6;
+    padding: 4px;
+}
+
+.subfotos {
+    margin-top: 10px;
+    margin-left: 75px;
+    display: flex;
+    gap: 5px;
+}
+
+.subfotos img {
+    width: 100px;
+    height: auto;
+    border-radius: 10px;
+    background-color: #a0b2a6;
+    padding: 4px;
+}
+
+.product-info {
+    max-width: 400px;
+}
+
+.logo {
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.icon {
+    position: absolute;
+    right: 20px;
+    top: 55px;
+}
+
+.icon img {
+    width: 30px;
+    height: auto;
+}
+
+.container {
+    width: 1140px;
+    margin: 0 auto;
+}
+
+
+/* Tekst */
+p {
+  font-family: Arial;
+  color: #61988E;
+  font-weight: 400;
+  font-size: 18px;
+}
+
+a{
+    color: #83FFAC;;
+    text-decoration: none;
+}
+
+h1 {
+    font-family: Arial;
+    color: #61988E;
+    font-weight: 700;
+    font-size: 58px;
+}
+
+h2 {
+    font-family: Arial;
+    color: #61988E;
+    font-weight: 600;
+    font-size: 42px;
+}
+
+h3 {
+    font-family: Arial;
+    color: #61988E;
+    font-weight: 500;
+    font-size: 26px;
+}
+
+h4 {
+    font-family: Arial;
+    color: #61988E;
+    font-weight: 500;
+    font-size: 18px;
+}
+
+
+
+/* Contact Pagina */
+.contact-form {
+    max-width: 500px;
+    margin: 0 auto 60px auto;
+    display: flex;
+    flex-direction: column; /* items onder elkaar*/
+    gap: 20px; /* ruimte tussen elkaar*/
+}
+
+.contact-form label {
+    color: #83FFAC;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #61988E;
+    font-size: 16px;
+    width: 100%;
+    background-color: #f8f8f8;
+}
+
+.contact-form textarea {
+    min-height: 150px;
+    resize: none;
+}
+
+.contact-form button {
+    background-color: #61988E;
+    color: #fff;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.contact-form button:hover {
+    background-color: #83FFAC;
+    color: #07090F;
+}
+
+
+
+
+/* Footer */
+footer {
+    width: 100%;
+    margin-left: 75px;
+    color: #61988E;
+}

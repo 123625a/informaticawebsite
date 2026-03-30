@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <title>Ranya</title> <!-- Titel van de site, waar je op klikt als je van tabblad wisselt-->
+        <link rel="stylesheet" href="website.css"> <!-- css code importeren -->
+        <link href="https://fonts.googleapis.com" rel="stylesheet"> <!-- Importeren font van google fonts -->
+    </head>
+    <body>
+        <nav>
+            <div class="nav-container">
+                <div class="logo"><a href="Website.html"><img src="logo.png"></a></div> <!-- Logo -->
+                <ul class="nav-links">
+                    <!-- Alle knopen in de bovenste balk -->
+                    <li><a href="Website.html">Home</a></li>
+                    <li><a href="all-products.html">Shop All</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                        <li>
+                            <a href="checkout.html">
+                                <div class="icon">
+                                    <img src="add-to-cart.png">
+                                </div>
+                            </a>
+                        </li>            
+                </ul>
+            </div>
+        </nav>
+        <div class="wrapper">
+                <h1>Contact Us</h1>
+                <p>If you have any questions or need help, please fill out the form below and we'll get back to you.</p>
+
+                <form class="contact-form" action="mailto:123625@ashramcollege.nl" method="post" enctype="text/plain"> <!-- zorgt ervoor dat er een mail naar mij wordt gestuurd -->
+                    <label for="name">
+                        Name
+                        <input type="text" name="name" placeholder="Your Name" required> <!-- input plaats voor je naam -->
+                    </label> <!-- Dit staat boven de input -->
+
+                    <label for="email">
+                        Email
+                        <input type="email" name="email" placeholder="Your Email" required> <!-- input plaats voor je email, 'name' is het opslaan van de email zodat het bericth vanaf die mail kan worden verstuurd. -->
+                    </label> <!-- Dit staat boven de input -->
+
+                    <label for="message">
+                        Message
+                        <textarea name="message" placeholder="Your Message" required></textarea> <!-- input plek om bericht te sturen -->
+                    </label> <!-- Dit staat boven de input -->
+
+                    <button type="submit">Send Message</button> <!-- knop om bericht/mail te versturen -->
+                </form>
+            </div>
+
+            <footer>Website is Copyrighted</footer>
+    </body>
+</html>
+
+
